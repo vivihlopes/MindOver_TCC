@@ -22,6 +22,25 @@ Navigate the computer world, solve puzzles, defeat enemies, and collect computer
 
 ---
 
+
+## Screenshots
+
+### Main Menu
+![Main Menu](Screenshots/Menu_Screenshot.png)
+
+### Game Environments
+
+<p align="center">
+  <img src="Screenshots/Pinheiros_Screenshot.png" width="48%">
+  <img src="Screenshots/Cerejeiras_Screenshot.png" width="48%">
+</p>
+
+<p align="center">
+  <img src="Screenshots/Floresta_Screenshot.png" width="48%">
+  <img src="Screenshots/Quadrinhos_Screenshot.png" width="48%">
+</p>
+
+
 ## I code with
 
 <p align="left">
